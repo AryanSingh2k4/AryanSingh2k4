@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="260" height="64">
-<rect x="1.5" y="1.5" width="257" height="61" rx="31" fill="#0c1422" stroke="#26354a" stroke-width="1.6"/>
-<rect x="1.5" y="1.5" width="257" height="61" rx="31" fill="url(#sheen)"/>
-<defs><radialGradient id="sheen" cx="0" cy="0" r="1"><stop stop-color="#1b2a42" stop-opacity=".55"/><stop offset=".65" stop-color="#0c1422" stop-opacity="0"/></radialGradient></defs>
-<g fill="none" stroke="#ff6267" stroke-width="2.2" stroke-linecap="round"><circle cx="19" cy="22" r="3.4"/><circle cx="19" cy="42" r="3.4"/><circle cx="31" cy="27" r="3.4"/><path d="M19 25.4v13.2M31 30.4c0 6-12 4-12 8.2"/></g>
-<text x="56" y="39" fill="#f6efe3" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" letter-spacing=".2">GitHub</text>
-<path d="M230 25l7 7-7 7" fill="none" stroke="#ff6267" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
-</svg>
