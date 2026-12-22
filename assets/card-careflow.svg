@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300">
+<rect x="1.5" y="1.5" width="557" height="297" rx="16" fill="#0c1422" stroke="#26354a" stroke-width="1.6"/><rect x="1.5" y="1.5" width="557" height="297" rx="16" fill="url(#sheen)"/>
+<defs>
+  <radialGradient id="sheen" cx="0" cy="0" r="1">
+    <stop stop-color="#1b2a42" stop-opacity=".55"/><stop offset=".6" stop-color="#0c1422" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#e3202c"/><stop offset="1" stop-color="#8f0d1a"/>
+  </linearGradient>
+</defs>
+<g stroke="#9ba6b2" fill="none" stroke-width="1.2" opacity=".5"><path d="M18 282v-14h14M542 282v-14h-14M18 18V4h14M542 18V4h-14"/></g>
+<g opacity=".05" transform="translate(392 96)" fill="none" stroke="#ff6267" stroke-width="1.5">
+  <path d="M64 2Q122 26 122 72V128L64 152 6 128V72Q6 26 64 2Z"/>
+  <path d="M64 16Q108 35 108 72V116L64 134 20 116V72Q20 35 64 16Z"/>
+</g>
+<g transform="translate(30 24)"><path d="M23 1Q44 9 44 25V45L23 53 2 45V25Q2 9 23 1Z" fill="#142033" stroke="#ff6267" stroke-width="1.8"/><path d="M23 5Q40 12 40 25V42L23 49 6 42V25Q6 12 23 5Z" fill="none" stroke="#4a0208" stroke-width="1.4"/><path d="M23 13v16M15 21h16" stroke="#ff6267" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M9 39h6l4-9 5 15 4-8h7" fill="none" stroke="#f6efe3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="94" y="58" fill="#f6efe3" font-family="Georgia,'Times New Roman',serif" font-size="31" font-weight="700" letter-spacing="-.6">CareFlow</text><text x="95" y="80" fill="#ff6267" font-family="'IBM Plex Mono',Consolas,monospace" font-size="12.5">med-careflow.vercel.app</text><text x="530" y="46" text-anchor="end" fill="#ffcc66" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="21" opacity=".85">I</text>
+<path d="M30 96H530" stroke="#26354a" stroke-width="1.2"/>
+<rect x="30" y="108" width="66.0" height="25" rx="12.5" fill="#142033" stroke="#2e415a" stroke-width="1.2"/><text x="63.0" y="125" text-anchor="middle" fill="#c6cfdb" font-family="'IBM Plex Mono',Consolas,monospace" font-size="11.5">Gemini</text><rect x="104.0" y="108" width="94.0" height="25" rx="12.5" fill="#142033" stroke="#2e415a" stroke-width="1.2"/><text x="151.0" y="125" text-anchor="middle" fill="#c6cfdb" font-family="'IBM Plex Mono',Consolas,monospace" font-size="11.5">PostgreSQL</text><rect x="206.0" y="108" width="80.0" height="25" rx="12.5" fill="#142033" stroke="#2e415a" stroke-width="1.2"/><text x="246.0" y="125" text-anchor="middle" fill="#c6cfdb" font-family="'IBM Plex Mono',Consolas,monospace" font-size="11.5">pgvector</text>
+<text x="30" y="172" fill="#d9d2c6" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5">An AI clinic receptionist and patient portal built with</text><text x="30" y="195" fill="#d9d2c6" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5">synthetic data. I tested retrieval across 36 documents with</text><text x="30" y="218" fill="#d9d2c6" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5">50 queries and measured an 86.4% Hit@4.</text>
+<path d="M30 248H530" stroke="#26354a" stroke-width="1.2"/><text x="30" y="274" fill="#ff6267" font-family="'IBM Plex Mono',Consolas,monospace" font-size="12" letter-spacing="1.2">OPEN PROJECT ↗</text><g transform="translate(516 266)" fill="#ff6267" opacity=".8"><path d="M0-5L5 0 0 5-5 0Z"/></g>
+</svg>

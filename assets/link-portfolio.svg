@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="260" height="64">
+<rect x="1.5" y="1.5" width="257" height="61" rx="31" fill="#0c1422" stroke="#26354a" stroke-width="1.6"/>
+<rect x="1.5" y="1.5" width="257" height="61" rx="31" fill="url(#sheen)"/>
+<defs><radialGradient id="sheen" cx="0" cy="0" r="1"><stop stop-color="#1b2a42" stop-opacity=".55"/><stop offset=".65" stop-color="#0c1422" stop-opacity="0"/></radialGradient></defs>
+<g fill="none" stroke="#ff6267" stroke-width="2" stroke-linecap="round"><circle cx="24" cy="32" r="10"/><ellipse cx="24" cy="32" rx="4.4" ry="10"/><path d="M14 32h20M16.5 26.5h15M16.5 37.5h15"/></g>
+<text x="56" y="39" fill="#f6efe3" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" letter-spacing=".2">Portfolio</text>
+<path d="M230 25l7 7-7 7" fill="none" stroke="#ff6267" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+</svg>
