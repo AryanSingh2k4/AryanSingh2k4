@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 354" width="1120" height="354">
+<title>Aryan Singh — AI, cybersecurity and web development</title>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .glow { animation: breathe 7s ease-in-out infinite alternate; }
+  .rays { animation: turn 140s linear infinite; transform-origin: 846px 150px; }
+  .cloud { animation: drift 28s ease-in-out infinite alternate; }
+  .cloud.b { animation-duration: 38s; animation-delay: -9s; }
+  .bird { animation: glide 9s ease-in-out infinite alternate; }
+  .bird.b { animation-delay: -3s; animation-duration: 11s; }
+  .steam { animation: rise 3.6s ease-in-out infinite; }
+  .steam.b { animation-delay: -1.7s; }
+  .cursor { animation: blink 1.1s steps(2, end) infinite; }
+  .spark { animation: shine 4.5s ease-in-out infinite; }
+}
+@keyframes breathe { from { opacity: .55; } to { opacity: .95; } }
+@keyframes turn { to { transform: rotate(360deg); } }
+@keyframes drift { from { transform: translateX(-12px); } to { transform: translateX(14px); } }
+@keyframes glide { from { transform: translate(-6px, 2px); } to { transform: translate(8px, -4px); } }
+@keyframes rise { 0% { opacity: 0; transform: translateY(4px); } 35% { opacity: .8; } 100% { opacity: 0; transform: translateY(-16px); } }
+@keyframes blink { 50% { opacity: 0; } }
+@keyframes shine { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+</style>
+<defs>
+  <clipPath id="frame"><rect width="1120" height="354" rx="18"/></clipPath>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#fff8ea"/>
+    <stop offset=".55" stop-color="#ffedd0"/>
+    <stop offset="1" stop-color="#ffd9a6"/>
+  </linearGradient>
+  <radialGradient id="sun" cx=".38" cy=".32" r=".78">
+    <stop stop-color="#ffc56f"/>
+    <stop offset=".55" stop-color="#ff8a3c"/>
+    <stop offset="1" stop-color="#ed531e"/>
+  </radialGradient>
+  <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+    <stop stop-color="#ffb35c" stop-opacity=".5"/>
+    <stop offset="1" stop-color="#ffb35c" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#3a2c22"/>
+    <stop offset="1" stop-color="#171210"/>
+  </linearGradient>
+  <path id="spark" d="M0-15Q1-1 10 0Q1 1 0 15Q-1 1-10 0Q-1-1 0-15Z"/>
+  <g id="birdmark" fill="none" stroke="#3c2d21" stroke-width="2.6" stroke-linecap="round">
+    <path d="M-12 0Q-6-8 0 0Q6-8 12 0"/>
+  </g>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1120" height="354" fill="url(#sky)"/>
+  <g class="cloud" fill="#fffaf0" opacity=".55">
+    <ellipse cx="586" cy="48" rx="50" ry="10"/>
+    <ellipse cx="616" cy="40" rx="28" ry="8"/>
+  </g>
+  <g class="cloud b" fill="#fffaf0" opacity=".42">
+    <ellipse cx="1012" cy="82" rx="44" ry="9"/>
+    <ellipse cx="986" cy="75" rx="24" ry="7"/>
+  </g>
+  <!-- power lines run behind the sun -->
+  <g fill="none" stroke="#4a392c" stroke-width="1.5" opacity=".45">
+    <path d="M470 20Q700 92 1120 44"/>
+    <path d="M430 58Q720 140 1120 104"/>
+  </g>
+  <!-- sun -->
+  <circle class="glow" cx="846" cy="150" r="198" fill="url(#halo)"/>
+  <g class="rays" opacity=".4" stroke="#ff8a3c" stroke-width="2" stroke-linecap="round">
+    <path d="M846 28v-11M846 272v11M724 150h-12M968 150h12M760 64l-9-9M932 236l9 9M932 64l9-9M760 236l-9 9"/>
+  </g>
+  <circle cx="846" cy="150" r="108" fill="url(#sun)"/>
+  <circle cx="846" cy="150" r="108" fill="none" stroke="#ffd79a" stroke-width="2" opacity=".55"/>
+  <path d="M762 122Q846 104 932 128M758 164Q846 148 938 168" stroke="#ffd79a" stroke-width="3" stroke-linecap="round" opacity=".3" fill="none"/>
+  <!-- birds -->
+  <g class="bird"><use href="#birdmark" transform="translate(548 92) scale(1.15)"/></g>
+  <g class="bird b"><use href="#birdmark" transform="translate(606 70) scale(.95)"/></g>
+  <g class="bird"><use href="#birdmark" transform="translate(664 100) scale(1.05)"/></g>
+  <!-- skyline sits in front of the lower sun -->
+  <g fill="#b9774a" opacity=".4">
+    <path d="M616 314V252h26v-14h18v14h30v-32h22v32h24v-48h10v-16h12v16h10v48h28v-26h20v26h34v-38h26v38h30v-22h22v22h36v-32h18v-18h14v18h18v32h28v-16h24v16h40V314Z"/>
+  </g>
+  <g fill="#8f5430" opacity=".42">
+    <path d="M664 314v-40h34v-12h20v12h44v-20h26v20h50v-14h18v14h40v-24h28v24h44v-10h20v10h40v-18h26v18h58V314Z"/>
+  </g>
+  <g stroke="#8f5430" stroke-width="1.6" opacity=".5" fill="none">
+    <path d="M744 222v-14m0 0-7 5m7-5 7 5M1010 244v-14m0 0-6 5m6-5 6 5"/>
+  </g>
+  <g fill="#ffd79a" opacity=".5">
+    <rect x="694" y="278" width="4" height="6"/><rect x="704" y="290" width="4" height="6"/><rect x="714" y="278" width="4" height="6"/>
+    <rect x="772" y="284" width="4" height="6"/><rect x="784" y="272" width="4" height="6"/><rect x="796" y="286" width="4" height="6"/>
+    <rect x="846" y="282" width="4" height="6"/><rect x="858" y="294" width="4" height="6"/><rect x="870" y="282" width="4" height="6"/>
+    <rect x="928" y="286" width="4" height="6"/><rect x="940" y="274" width="4" height="6"/><rect x="952" y="288" width="4" height="6"/>
+    <rect x="1030" y="288" width="4" height="6"/><rect x="1042" y="300" width="4" height="6"/><rect x="1054" y="288" width="4" height="6"/>
+  </g>
+  <!-- rooftop ledge -->
+  <path d="M0 320H1120V354H0Z" fill="url(#roof)"/>
+  <path d="M0 314H1120V320H0Z" fill="#3a2c22"/>
+  <path d="M0 314H1120" stroke="#ed531e" stroke-width="2" opacity=".6"/>
+  <g transform="translate(-100 -31.4) scale(1.1)">
+  <!-- contact shadows -->
+  <ellipse cx="1040" cy="317" rx="58" ry="5" fill="#000" opacity=".35"/>
+  <ellipse cx="926" cy="318" rx="52" ry="4" fill="#000" opacity=".32"/>
+  <ellipse cx="864" cy="318" rx="22" ry="3" fill="#000" opacity=".3"/>
+  <!-- mug with steam -->
+  <g>
+    <g class="steam" fill="none" stroke="#fcf4e4" stroke-width="2.4" stroke-linecap="round" opacity=".8">
+      <path d="M862 282q-6-8 0-15t0-13"/>
+    </g>
+    <path d="M850 290h28v22a6 6 0 0 1-6 6h-16a6 6 0 0 1-6-6Z" fill="#fcf4e4"/>
+    <path d="M878 296q9 2 7 10-2 5-8 5" fill="none" stroke="#fcf4e4" stroke-width="3"/>
+  </g>
+  <!-- coder silhouette -->
+  <g>
+    <path d="M1058 314q-48 4-88-6l-18 6Z" fill="#120d0a"/>
+    <path d="M1012 250q26-16 48 10 16 24 10 54h-66q-8-40 8-64Z" fill="#1f1713"/>
+    <path d="M1018 268q-44 8-80 24" fill="none" stroke="#1f1713" stroke-width="17" stroke-linecap="round"/>
+    <circle cx="936" cy="294" r="9" fill="#1f1713"/>
+    <circle cx="1000" cy="212" r="21" fill="#1f1713"/>
+    <g fill="#1f1713">
+      <circle cx="982" cy="199" r="7"/><circle cx="996" cy="189" r="8"/><circle cx="1012" cy="191" r="8"/><circle cx="1022" cy="203" r="7"/><circle cx="1022" cy="218" r="6"/>
+    </g>
+    <path d="M978 204Q1000 174 1024 202" fill="none" stroke="#ed531e" stroke-width="6" stroke-linecap="round"/>
+    <rect x="972" y="200" width="14" height="19" rx="5" fill="#ed531e"/>
+    <path d="M1048 254q18 28 14 58" fill="none" stroke="#ff8a3c" stroke-width="2.6" stroke-linecap="round" opacity=".7"/>
+    <!-- laptop resting on the ledge -->
+    <path d="M894 252l64-8 8 58-64 8Z" fill="#120d0a" stroke="#ff8a3c" stroke-width="1.8"/>
+    <text x="908" y="286" transform="rotate(-7 908 286)" fill="#fcf4e4" font-family="Consolas,'IBM Plex Mono',monospace" font-size="16" font-weight="700">&lt;/&gt;</text>
+    <rect class="cursor" x="934" y="272" width="3" height="11" transform="rotate(-7 934 272)" fill="#ff8a3c"/>
+    <path d="M888 310h84l10 8H878Z" fill="#120d0a"/>
+  </g>
+  </g>
+  <!-- glints -->
+  <use class="spark" href="#spark" transform="translate(1004 34) scale(.85)" fill="#ed531e"/>
+  <use class="spark" href="#spark" transform="translate(682 44) scale(.55)" fill="#ed531e" opacity=".7"/>
+  <!-- copy -->
+  <g font-family="Georgia,'Times New Roman',serif">
+    <text x="92" y="104" fill="#ed531e" font-family="'Segoe Script','Bradley Hand','Comic Sans MS',cursive" font-style="italic" font-size="34" transform="rotate(-4 92 104)">Hey, I’m</text>
+    <path d="M238 88q32 0 34 30m0 0-11-8m11 8 6-12" fill="none" stroke="#ed531e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="88" y="204" fill="#1e1b19" font-size="84" font-weight="700" letter-spacing="-2.2">Aryan Singh<tspan fill="#ed531e">.</tspan></text>
+    <path d="M98 240q104-14 220-9 88 4 146-7" fill="none" stroke="#ed531e" stroke-width="6" stroke-linecap="round"/>
+    <path d="M116 250q90-11 190-8" fill="none" stroke="#ed531e" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  </g>
+  <text x="94" y="288" fill="#5a4736" font-family="'IBM Plex Mono',Consolas,monospace" font-size="15.5" letter-spacing="2.4">AI  ·  CYBERSECURITY  ·  WEB DEVELOPMENT</text>
+</g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200">
+<title>The rooftop terminal. Read the note.</title>
+<style>
+text{font-family:Consolas,'Liberation Mono',monospace;font-size:22px;fill:#fcf4e4}
+@media(prefers-reduced-motion:no-preference){
+#typing{animation:write 1.5s steps(13,end) .2s backwards}
+#reply{animation:appear .2s 1.75s backwards}
+#prompt{animation:appear .2s 2.1s backwards}
+#cursor{animation:blink .8s steps(2,end) 2.3s 3}
+}
+@keyframes write{from{width:0}to{width:173px}}
+@keyframes appear{from{opacity:0}to{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+</style>
+<defs><clipPath id="mask"><rect id="typing" x="256" y="60" width="173" height="40"/></clipPath>
+<linearGradient id="bg" x2="0" y2="1"><stop stop-color="#1a1614"/><stop offset="1" stop-color="#2a1d16"/></linearGradient></defs>
+<rect x="1" y="1" width="898" height="198" rx="11" fill="url(#bg)" stroke="#8a5a3e" stroke-width="2"/>
+<path d="M1 46H899" stroke="#6b4630"/>
+<g fill="#ed531e"><circle cx="28" cy="24" r="6"/><circle cx="49" cy="24" r="6" opacity=".6"/><circle cx="70" cy="24" r="6" opacity=".3"/></g>
+<text x="450" y="31" text-anchor="middle" style="font-size:18px;letter-spacing:3px;fill:#e0c9b4">THE ROOFTOP TERMINAL</text>
+<text x="872" y="31" text-anchor="end" style="font-size:17px;fill:#ff9a6b">18:04</text>
+<text x="26" y="88" style="fill:#ff7a3d">aryan@rooftop:~$</text>
+<text x="256" y="88" clip-path="url(#mask)">cat note.txt</text>
+<text id="reply" x="26" y="127">The best way to learn is to build.</text>
+<g id="prompt"><text x="26" y="169" style="fill:#ff7a3d">aryan@rooftop:~$</text><rect id="cursor" x="256" y="149" width="12" height="24" fill="#fcf4e4"/></g>
+<g transform="translate(806 118)" fill="none">
+<circle cy="-20" r="23" fill="#ed531e" stroke="#ffc58a" stroke-width="2"/>
+<path d="M-50 30h100" stroke="#8a5a3e" stroke-width="2"/>
+<path d="M-38 30V18h13v12M-21 30V8h15v22M-2 30V22h11v8M13 30V12h17v18" stroke="#b0704a" stroke-width="2"/>
+<path d="M-34 10h16M-12 0h15M20 4h14" stroke="#fcf4e4" stroke-width="2.4" opacity=".55" stroke-linecap="round"/>
+</g>
+</svg>
