@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 96" role="img" aria-label="ScrutiniX">
+  <defs>
+    <linearGradient id="night" x2="1" y2="0.3">
+      <stop stop-color="#244149"/><stop offset="1" stop-color="#091417"/>
+    </linearGradient>
+    <radialGradient id="aura"><stop stop-color="#9eeaff" stop-opacity=".34"/><stop offset="1" stop-color="#9eeaff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion:no-preference){
+    .ink{stroke-dasharray:1;animation:write 4.8s infinite}.quill{transform-origin:33px 69px;animation:scribe 4.8s infinite}
+    @keyframes write{0%,100%{stroke-dashoffset:1}65%,85%{stroke-dashoffset:0}}
+    @keyframes scribe{0%,100%{transform:none}22%{transform:translateX(14px) rotate(-8deg)}42%{transform:translateX(26px) rotate(-21deg)}65%{transform:translateX(40px) rotate(-42deg)}83%{transform:translate(18px,-9px) rotate(-20deg)}}
+    .spark{animation:glide 5s ease-in-out infinite}
+    @keyframes glide{0%,10%{transform:translateX(0);opacity:0}22%,70%{opacity:1}85%,100%{transform:translateX(159px);opacity:0}}
+    .tracer{stroke-dasharray:70 960;animation:trace 9s linear infinite}
+    @keyframes trace{to{stroke-dashoffset:-1030}}
+    }
+  </style>
+  <rect width="460" height="96" fill="url(#night)"/>
+  <g fill="none" stroke="#cca566">
+    <path d="M6 15L15 6H445L454 15V81L445 90H15L6 81Z" opacity=".6"/>
+    <path d="M18 48L54 12 90 48 54 84Z" fill="#0d1c21"/>
+    <circle cx="54" cy="48" r="35" fill="url(#aura)" stroke="none"/>
+    <g color="#9eeaff" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2">
+      <path class="ink" d="M32 70h41" pathLength="1"/><g class="quill"><path d="M39 64Q44 27 74 26Q72 42 65 45H58L62 48Q57 56 44 58M33 69L65 35M46 44V54L55 53"/></g>
+    </g>
+    <path class="tracer" stroke="#9eeaff" opacity=".8" d="M6 15L15 6H445L454 15V81L445 90H15L6 81Z"/>
+    <path class="spark" stroke="none" fill="#9eeaff" d="M266 22l1 6 9 1-9 1-1 6-1-6-9-1 9-1Z"/>
+    <path d="M266 29H428m-6 0 6-4 6 4-6 4Z" opacity=".75"/>
+  </g>
+  <text x="108" y="34" font-family="Georgia,serif" font-size="15" letter-spacing="3" fill="#ebc483">CONTRACT III</text>
+  <text x="106" y="74" font-family="Georgia,serif" font-size="38" letter-spacing="2" fill="#f7f1e4">SCRUTINIX</text>
+</svg>
