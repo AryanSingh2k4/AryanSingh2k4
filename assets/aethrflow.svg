@@ -3,12 +3,28 @@
     <linearGradient id="night" x2="1" y2="0.3">
       <stop stop-color="#244149"/><stop offset="1" stop-color="#091417"/>
     </linearGradient>
+    <radialGradient id="aura"><stop stop-color="#c9adff" stop-opacity=".34"/><stop offset="1" stop-color="#c9adff" stop-opacity="0"/></radialGradient>
   </defs>
+  <style>
+    @media (prefers-reduced-motion:no-preference){
+    .bar{transform-origin:0 48px;animation:sound 1.55s ease-in-out infinite;stroke-width:3}
+    @keyframes sound{0%,100%{transform:scaleY(.35)}25%{transform:scaleY(.95)}48%{transform:scaleY(.5)}70%{transform:scaleY(1.18)}}
+    .spark{animation:glide 5.5s ease-in-out infinite}
+    @keyframes glide{0%,10%{transform:translateX(0);opacity:0}22%,70%{opacity:1}85%,100%{transform:translateX(159px);opacity:0}}
+    .tracer{stroke-dasharray:70 960;animation:trace 10s linear infinite}
+    @keyframes trace{to{stroke-dashoffset:-1030}}
+    }
+  </style>
   <rect width="460" height="96" fill="url(#night)"/>
   <g fill="none" stroke="#cca566">
     <path d="M6 15L15 6H445L454 15V81L445 90H15L6 81Z" opacity=".6"/>
     <path d="M18 48L54 12 90 48 54 84Z" fill="#0d1c21"/>
-    <path transform="translate(54 48)" d="M-23 0H-16L-12 -10 -6 14 0 -23 6 23 12 -10 16 0H23 M-17 9L0 28 17 9 M-17 -9L0 -28 17 -9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="54" cy="48" r="35" fill="url(#aura)" stroke="none"/>
+    <g color="#c9adff" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2">
+      <path d="M35 37L54 20 73 37M35 59L54 76 73 59" opacity=".6"/><path class="bar" style="animation-delay:-0s" d="M30 44V52"/><path class="bar" style="animation-delay:-0.29s" d="M36 40V56"/><path class="bar" style="animation-delay:-0.58s" d="M42 34V62"/><path class="bar" style="animation-delay:-0.8699999999999999s" d="M48 38V58"/><path class="bar" style="animation-delay:-1.16s" d="M54 27V69"/><path class="bar" style="animation-delay:-1.45s" d="M60 38V58"/><path class="bar" style="animation-delay:-1.7399999999999998s" d="M66 34V62"/><path class="bar" style="animation-delay:-2.03s" d="M72 40V56"/><path class="bar" style="animation-delay:-2.32s" d="M78 44V52"/>
+    </g>
+    <path class="tracer" stroke="#c9adff" opacity=".8" d="M6 15L15 6H445L454 15V81L445 90H15L6 81Z"/>
+    <path class="spark" stroke="none" fill="#c9adff" d="M266 22l1 6 9 1-9 1-1 6-1-6-9-1 9-1Z"/>
     <path d="M266 29H428m-6 0 6-4 6 4-6 4Z" opacity=".75"/>
   </g>
   <text x="108" y="34" font-family="Georgia,serif" font-size="15" letter-spacing="3" fill="#ebc483">CONTRACT IV</text>
