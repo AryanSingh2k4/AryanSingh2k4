@@ -1,4 +1,9 @@
-<p align="center"><img src="assets/north.png" width="100%" alt="Aryan Singh — Full-stack developer" /></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/north.png" />
+    <img src="assets/north.svg" width="100%" alt="Aryan Singh — Full-stack developer" />
+  </picture>
+</p>
 
 > My favourite part comes right after “it works.” That’s when I get to ask, **“Okay, what breaks it?”**
 
