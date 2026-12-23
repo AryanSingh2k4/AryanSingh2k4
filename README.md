@@ -83,7 +83,7 @@ B.E. in Computer Science and Engineering (IoT and Cyber Security including Block
 
 ---
 
-<p align="center"><strong>Send a raven</strong><br />
+<p align="center"><img src="assets/raven.svg" width="100%" alt="Send a raven" /><br />
 <a href="mailto:aryanvsingh641@gmail.com">Email</a> &nbsp; · &nbsp;
 <a href="https://www.linkedin.com/in/aryansingh2k4">LinkedIn</a> &nbsp; · &nbsp;
 <a href="https://discord.com/users/723399419650768897">Discord</a> &nbsp; · &nbsp;
