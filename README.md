@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/north.png" />
-    <img src="assets/north.svg" width="100%" alt="Aryan Singh — Full-stack developer" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/fire-and-ice.jpg" />
+    <img src="assets/fire-and-ice.svg" width="100%" alt="Aryan Singh — Full-stack developer" />
   </picture>
 </p>
 
@@ -58,7 +58,7 @@ I’m **Aryan Singh**, a computer science student at Lokmanya Tilak College of E
 
 </details>
 
-## ![The Chronicle](assets/chronicle.jpg)
+## The chronicle
 
 **Phasecor Healthcare** · Technical Operations Lead · Nov 2025 – present<br />
 I run the website and online store. My automation cut manual work on orders and enquiries by **70%**.
