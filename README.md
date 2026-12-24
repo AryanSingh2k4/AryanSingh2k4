@@ -58,7 +58,7 @@ I’m **Aryan Singh**, a computer science student at Lokmanya Tilak College of E
 
 </details>
 
-## The chronicle
+## ![The Chronicle](assets/chronicle.jpg)
 
 **Phasecor Healthcare** · Technical Operations Lead · Nov 2025 – present<br />
 I run the website and online store. My automation cut manual work on orders and enquiries by **70%**.
