@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/fire-and-ice.jpg" />
-    <img src="assets/fire-and-ice.svg" width="100%" alt="Aryan Singh — Full-stack developer" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/throne.jpg" />
+    <img src="assets/throne.svg" width="100%" alt="Aryan Singh — AI, cybersecurity and web development" />
   </picture>
 </p>
 
@@ -88,7 +88,11 @@ B.E. in Computer Science and Engineering (IoT and Cyber Security including Block
 
 ---
 
-<p align="center"><img src="assets/raven.svg" width="100%" alt="Send a raven" /><br />
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/ghost.jpg" />
+    <img src="assets/ghost.svg" width="100%" alt="Send a raven — Jon Snow and Ghost" />
+  </picture><br />
 <a href="mailto:aryanvsingh641@gmail.com">Email</a> &nbsp; · &nbsp;
 <a href="https://www.linkedin.com/in/aryansingh2k4">LinkedIn</a> &nbsp; · &nbsp;
 <a href="https://discord.com/users/723399419650768897">Discord</a> &nbsp; · &nbsp;
