@@ -91,7 +91,7 @@ B.E. in Computer Science and Engineering (IoT and Cyber Security including Block
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/ghost.jpg" />
-    <img src="assets/ghost.svg" width="100%" alt="Send a raven — Jon Snow and Ghost" />
+    <img src="assets/ghost.svg" width="100%" alt="Winter is coming — Jon Snow and Ghost" />
   </picture><br />
 <a href="mailto:aryanvsingh641@gmail.com">Email</a> &nbsp; · &nbsp;
 <a href="https://www.linkedin.com/in/aryansingh2k4">LinkedIn</a> &nbsp; · &nbsp;
