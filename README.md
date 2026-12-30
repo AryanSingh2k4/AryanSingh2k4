@@ -1,4 +1,5 @@
 <p align="center">
+  <!-- Keep the static JPG first so readers who prefer reduced motion see it instead of the animated SVG. -->
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/throne.jpg" />
     <img src="assets/throne.svg" width="100%" alt="Aryan Singh — AI, cybersecurity and web development" />
